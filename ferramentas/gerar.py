@@ -5,6 +5,7 @@
 
 O português ocupa as colunas do inglês; o francês fica intacto. Os CSVs
 originais são guardados em originais/ (fora do git) na primeira execução.
+Perguntas ficam em <Modo>.txt e Respostas da Casa em <Modo>.respostas.txt.
 Formato das traduções: "#Id [coluna]texto [coluna]texto". Texto sem tradução
 continua em inglês.
 """
@@ -71,8 +72,12 @@ def main():
         total = sum(bool(l[i].strip()) for l in linhas[1:] for i in ingles)
         feitos = 0
 
-        arquivo = RAIZ / "traducoes" / f"{original.stem}.txt"
-        for ident, celulas in (ler_traducao(arquivo) if arquivo.exists() else {}).items():
+        traducoes = [
+            item
+            for arquivo in sorted((RAIZ / "traducoes").glob(f"{original.stem}*.txt"))
+            for item in ler_traducao(arquivo).items()
+        ]
+        for ident, celulas in traducoes:
             for col, texto in celulas.items():
                 onde = f"{original.stem} #{ident} [{col}]"
                 if ident not in por_id or col not in ingles:

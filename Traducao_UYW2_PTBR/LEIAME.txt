@@ -5,5 +5,5 @@ TRADUÇÃO: USE YOUR WORDS 2 (Português - Brasil)
 2. Substitua os arquivos quando solicitado.
 3. Abra o jogo normalmente. O português fica no lugar do inglês.
 
-Tradução em andamento: parte das Respostas da Casa ainda está em inglês.
+Vídeos, imagens, locução e a página do celular continuam em inglês.
 Para desfazer: Steam > Propriedades > Arquivos instalados > Verificar integridade.
