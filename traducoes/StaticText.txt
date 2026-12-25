@@ -1,0 +1,106 @@
+#string_press_any_key_to_play_pc [1]APERTE QUALQUER TECLA PARA JOGAR
+#string_press_any_key_to_play_xbox [1]APERTE <voffset=-20><sprite name="xbox_confirm"></voffset> PARA JOGAR
+#string_press_any_key_to_play_playstation [1]APERTE <voffset=-20><sprite name="playstation_confirm"></voffset> PARA JOGAR
+#string_press_any_key_to_play_switch [1]APERTE <voffset=-20><sprite name="switch_confirm"></voffset> PARA JOGAR
+#string_back [1]VOLTAR
+#string_label_back_steam_deck [1]<voffset=-5><sprite name="steam_deck_back"></voffset>VOLTAR
+#string_label_back_xbox [1]<voffset=33><sprite name="xbox_back"></voffset>VOLTAR
+#string_label_back_playstation [1]<voffset=-10><sprite name="playstation_back"> VOLTAR
+#string_label_back_switch [1]<voffset=-10><sprite name="switch_back"> VOLTAR
+#string_skip [1]PULAR
+#string_main_menu [1]Menu Principal
+#string_new_party_match [1]Nova Partida
+#string_classic_party_match [1]Partida Clássica
+#string_mix_n_match [1]Partida Personalizada
+#string_settings [1]Configurações
+#string_quit [1]Sair
+#string_clear_disconnected [1]Limpar Desconectados
+#string_credits [1]Créditos
+#string_quit_to_main_menu [1]Sair para o Menu Principal
+#string_quit_to_desktop [1]Sair do Jogo
+#string_cancel [1]Cancelar
+#string_family_mode_tooltip [1]REMOVE PERGUNTAS E RESPOSTAS DA CASA ADULTAS (NÃO CENSURA AS RESPOSTAS DOS JOGADORES)
+#string_streamer_mode_tooltip [1]USA MÚSICA LIVRE DE DIREITOS AUTORAIS E AUMENTA O TEMPO PARA COMPENSAR O ATRASO!
+#string_spectator_mode_tooltip [1]PERMITE QUE ATÉ 1000 ESPECTADORES JOGUEM JUNTO!
+#string_house_answers_tooltip [1]DESATIVA AS RESPOSTAS DA CASA (AS ISCAS DA CASA CONTINUAM FUNCIONANDO)
+#string_fullscreen_tooltip [1]DESATIVE PARA JOGAR EM JANELA
+#string_master_volume_tooltip [1]AUMENTA OU DIMINUI TODOS OS SONS
+#string_music_volume_tooltip [1]AUMENTA OU DIMINUI O VOLUME DA MÚSICA
+#string_vo_volume_tooltip [1]AJUSTA O VOLUME DO LOCUTOR (ARRASTE TUDO PARA A ESQUERDA PARA DESATIVAR)
+#string_sfx_volume_tooltip [1]AUMENTA OU DIMINUI OS EFEITOS SONOROS
+#string_reset_audio_tooltip [1]RESTAURA OS VOLUMES PADRÃO
+#string_password_tooltip [1]CRIE UMA SENHA PARA CONTROLAR QUEM PODE ENTRAR
+#string_password_visibility_tooltip [1]OCULTAR/MOSTRAR SENHA
+#string_language_tooltip [1]MUDA O IDIOMA
+#string_continue_tooltip [1]VOLTA PARA O JOGO!
+#string_family_mode [1]Modo Família
+#string_streamer_mode [1]Modo Streamer
+#string_spectator_mode [1]Modo Espectador
+#string_house_answers [1]Respostas da Casa
+#string_fullscreen [1]Tela Cheia
+#string_master_volume [1]Volume Geral
+#string_music_volume [1]Volume da Música
+#string_vo_volume [1]Locutor
+#string_sfx_volume [1]Efeitos Sonoros
+#string_reset_audio [1]Restaurar Volumes
+#string_password [1]Senha
+#string_password_placeholder [1]Digite uma senha
+#string_language [1]Idioma
+#string_english [1]Português
+#string_french [1]Francês
+#string_continue [1]CONTINUAR
+#string_on [1]SIM
+#string_off [1]NÃO
+#string_play_again [1]JOGAR<br>DE NOVO
+#string_back_to_main_menu [1]VOLTAR<br>AO MENU
+#string_party_code [1]CÓDIGO DA SALA
+#string_join_anytime [1]Entre quando quiser!
+#string_fill_in_the_blank [1](COMPLETE A FRASE!)
+#string_vote_for_your_favorite [1]VOTE NA<br>SUA FAVORITA!
+#string_vote_for_your_favorite_inline [1]VOTE NA SUA FAVORITA!
+#string_choose_mini_games [1]Escolha 6 minijogos
+#string_choose_lighting_round [1]Escolha 1 Rodada Relâmpago
+#string_your_custom_match [1]Ordem da Sua Partida
+#string_selection_complete [1]Seleção Concluída
+#string_see_you_later [1]Até Mais
+#string_join_1 [1]Acesse
+#string_join_2 [1]e
+#string_join_3 [1]digite o código da sala:
+#string_creating_room [1]Criando Sala...
+#string_spectator_join [1]Para 3 a 6 jogadores. Se mais de 6 pessoas quiserem participar, ative o "Modo Espectador" nas configurações!
+#string_round_1 [1]Rodada 1
+#string_of_seven [1](de 7)
+#string_connection_lost [1]Conexão Perdida
+#string_warning_disconnected [1]Você foi desconectado do servidor. Tentando reconectar
+#string_disconnected [1]Desconectado
+#string_book_it_prompt [1]INVENTE UM TÍTULO PARA ESTE LIVRO!
+#string_letterheads_prompt [1]O QUE SIGNIFICAM ESSAS 3 INICIAIS?
+#string_ootq_instructions_1 [1]DESTA VEZ SÃO 3 PERGUNTAS<br>SÓ 60 SEGUNDOS CADA!<br>(ENTÃO SEJA RÁPIDO)
+#string_ootq_instructions_1_streamer [1]DESTA VEZ SÃO 3 PERGUNTAS<br>SÓ 90 SEGUNDOS CADA!<br>(ENTÃO SEJA RÁPIDO)
+#string_ootq_instructions_2 [1]OS PONTOS AUMENTAM A CADA PERGUNTA E AS PENALIDADES VALEM EM DOBRO!
+#string_ootq_instructions_3 [1]NÃO EXISTE RESPOSTA "CERTA"<br> AS PERGUNTAS SÃO FALSAS!<br>(É SÓ SER ENGRAÇADO)
+#string_survey_says_instructions_all_points [1]TODOS OS PONTOS
+#string_survey_says_instructions_doubled [1]EM DOBRO!
+#string_survey_says_instructions_3_prompts [1]3 PERGUNTAS!<br>60 SEGUNDOS CADA!<br>SEJA ENGRAÇADO!
+#string_survey_says_instructions_3_prompts_streamer [1]3 PERGUNTAS!<br>90 SEGUNDOS CADA!<br>SEJA ENGRAÇADO!
+#string_trophy_joker [1]<size=70%>O<br><size=100%>Coringa de Ouro
+#string_trophy_punbelievable [1]<size=70%>A<br><size=100%>Placa do Trocadilho
+#string_trophy_meanie [1]<size=70%>A<br><size=100%>Medalha da Maldade
+#string_trophy_dirtybird [1]<size=70%>O<br><size=100%>Troféu Boca Suja
+#string_trophy_freespeech [1]<size=70%>A<br><size=100%>Fita da Livre Expressão
+#string_unknown_string [1]Erro: Texto Desconhecido
+#string_switch [1]Trocar
+#string_yes [1]Sim
+#string_no [1]Não
+#string_no_storage_available [1]Sem Armazenamento Disponível
+#string_no_storage_available_desc [1]Não será possível salvar configurações nem progresso. Deseja continuar sem salvar?
+#string_return_to_main_menu_desc [1]A sala foi fechada por inatividade
+#string_return_to_main_menu [1]Sala Fechada
+#string_predict_the_winner [1]Quem você acha que vai vencer a partida?
+#string_the_spectators_giveth [1]Qual jogador merece 1000 pontos extras?
+#string_the_spectators_taketh [1]Escolha um jogador para perder 1000 pontos!
+#string_title_and [1]e
+#string_title_present [1]apresentam
+#string_insert_subtitle [1][Insira a legenda aqui.]
+#string_network_error [1]Erro de Comunicação com a Rede
+#string_network_desc [1]Ocorreu um erro ao conectar ao servidor. Tentar reconectar?

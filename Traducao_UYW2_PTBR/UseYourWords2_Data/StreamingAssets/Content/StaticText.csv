@@ -1,0 +1,123 @@
+Id,en,fr
+string_press_any_key_to_play_pc,APERTE QUALQUER TECLA PARA JOGAR,APPUYEZ SUR UNE TOUCHE POUR JOUER
+string_press_any_key_to_play_xbox,"APERTE <voffset=-20><sprite name=""xbox_confirm""></voffset> PARA JOGAR","APPUYEZ SUR <voffset=-20><sprite name=""xbox_confirm""></voffset> POUR JOUER"
+string_press_any_key_to_play_playstation,"APERTE <voffset=-20><sprite name=""playstation_confirm""></voffset> PARA JOGAR","APPUYEZ SUR <voffset=-20><sprite name=""playstation_confirm""></voffset> POUR JOUER"
+string_press_any_key_to_play_switch,"APERTE <voffset=-20><sprite name=""switch_confirm""></voffset> PARA JOGAR","APPUYEZ SUR <voffset=-20><sprite name=""switch_confirm""></voffset> POUR JOUER"
+string_back_pc,"<sprite name=""steam_back"">","<sprite name=""steam_back"">"
+string_back_steam_deck,"<sprite name=""steam_deck_back"">","<sprite name=""steam_deck_back"">"
+string_back_xbox,"<sprite name=""xbox_back"">","<sprite name=""xbox_back"">"
+string_back_playstation,"<sprite name=""playstation_back"">","<sprite name=""playstation_back"">"
+string_back_switch,"<sprite name=""switch_back"">","<sprite name=""switch_back"">"
+string_confirm_pc,"<sprite name=""steam_confirm"">","<sprite name=""steam_confirm"">"
+string_confirm_xbox,"<sprite name=""xbox_confirm"">","<sprite name=""xbox_confirm"">"
+string_confirm_playstation,"<sprite name=""playstation_confirm"">","<sprite name=""playstation_confirm"">"
+string_confirm_switch,"<sprite name=""switch_confirm"">","<sprite name=""switch_confirm"">"
+string_options_xbox,"<sprite name=""xbox_start"">","<sprite name=""xbox_start"">"
+string_options_playstation,"<sprite name=""ps5_start"">","<sprite name=""ps5_start"">"
+string_options_switch,"<sprite name=""switch_plus"">","<sprite name=""switch_plus"">"
+string_back,VOLTAR,RETOUR
+string_label_back_steam_deck,"<voffset=-5><sprite name=""steam_deck_back""></voffset>VOLTAR","<voffset=-5><sprite name=""steam_deck_back""></voffset> RETOUR"
+string_label_back_xbox,"<voffset=33><sprite name=""xbox_back""></voffset>VOLTAR","<voffset=33><sprite name=""xbox_back""></voffset> RETOUR"
+string_label_back_playstation,"<voffset=-10><sprite name=""playstation_back""> VOLTAR","<voffset=-10><sprite name=""playstation_back""></voffset> RETOUR"
+string_label_back_switch,"<voffset=-10><sprite name=""switch_back""> VOLTAR","<voffset=-10><sprite name=""switch_back""></voffset> RETOUR"
+string_skip,PULAR,PASSER
+string_main_menu,Menu Principal,Menu principal
+string_new_party_match,Nova Partida,Nouvelle Partie
+string_classic_party_match,Partida Clássica,Partie classique
+string_mix_n_match,Partida Personalizada,Partie personnalisée
+string_settings,Configurações,Réglages
+string_quit,Sair,Quitter
+string_clear_disconnected,Limpar Desconectados,Supprimer joueurs inactifs
+string_credits,Créditos,Crédits
+string_quit_to_main_menu,Sair para o Menu Principal,Quitter le menu principal
+string_quit_to_desktop,Sair do Jogo,Quitter/Retour Bureau
+string_cancel,Cancelar,Annuler
+string_family_mode_tooltip,REMOVE PERGUNTAS E RESPOSTAS DA CASA ADULTAS (NÃO CENSURA AS RESPOSTAS DOS JOGADORES),DÉSACTIVER LES CONTENUS POUR ADULTES ET HOUSE ANSWERS/RÉPONSES DE L'ORDINATEUR (NE CENSURE PAS LES RÉPONSES DES JOUEURS)
+string_streamer_mode_tooltip,USA MÚSICA LIVRE DE DIREITOS AUTORAIS E AUMENTA O TEMPO PARA COMPENSAR O ATRASO!,UTILISER DE LA MUSIQUE SANS DROIT D'AUTEUR ET PROLONGER LE CHRONO POUR COMPENSER LA LATENCE
+string_spectator_mode_tooltip,PERMITE QUE ATÉ 1000 ESPECTADORES JOGUEM JUNTO!,AUTORISER PLUS DE 1 000 JOUEURS DANS LE PUBLIC
+string_house_answers_tooltip,DESATIVA AS RESPOSTAS DA CASA (AS ISCAS DA CASA CONTINUAM FUNCIONANDO),DÉSACTIVER LES HOUSE ANSWERS (LES HOUSE DECOYS RESTENT ACTIVÉS)
+string_fullscreen_tooltip,DESATIVE PARA JOGAR EM JANELA,DÉSACTIVER ET AFFICHER LE JEU DANS UNE FENÊTRE
+string_master_volume_tooltip,AUMENTA OU DIMINUI TODOS OS SONS,AJUSTER LE VOLUME DE TOUTES LES SOURCES SONORES
+string_music_volume_tooltip,AUMENTA OU DIMINUI O VOLUME DA MÚSICA,AJUSTER LE VOLUME DE LA MUSIQUE
+string_vo_volume_tooltip,AJUSTA O VOLUME DO LOCUTOR (ARRASTE TUDO PARA A ESQUERDA PARA DESATIVAR),AJUSTER LE VOLUME DE LA VOIX-OFF (FAIRE GLISSER COMPLÈTEMENT À GAUCHE POUR DÉSACTIVER LA VOIX-OFF)
+string_sfx_volume_tooltip,AUMENTA OU DIMINUI OS EFEITOS SONOROS,AJUSTER LE VOLUME DES EFFETS SONORES
+string_reset_audio_tooltip,RESTAURA OS VOLUMES PADRÃO,RÉINITIALISER LE VOLUME PAR DÉFAUT
+string_password_tooltip,CRIE UMA SENHA PARA CONTROLAR QUEM PODE ENTRAR,CRÉER UN MOT DE PASSE D'ACCÈS À LA PARTIE
+string_password_visibility_tooltip,OCULTAR/MOSTRAR SENHA,MASQUER/AFFICHER LE MOT DE PASSE
+string_language_tooltip,MUDA O IDIOMA,CHANGER DE LANGUE
+string_continue_tooltip,VOLTA PARA O JOGO!,REVENIR AU JEU
+string_family_mode,Modo Família,Mode Familial
+string_streamer_mode,Modo Streamer,Mode Streaming
+string_spectator_mode,Modo Espectador,Mode Public
+string_house_answers,Respostas da Casa,House Answers
+string_fullscreen,Tela Cheia,Plein écran
+string_master_volume,Volume Geral,Volume général
+string_music_volume,Volume da Música,Volume de la musique
+string_vo_volume,Locutor,Voix-off
+string_sfx_volume,Efeitos Sonoros,Effets sonores
+string_reset_audio,Restaurar Volumes,Réinitialiser le volume
+string_password,Senha,Mot de passe
+string_password_placeholder,Digite uma senha,Entrer un mot de passe unique
+string_language,Idioma,Langue
+string_english,Português,Anglais
+string_french,Francês,Français
+string_continue,CONTINUAR,CONTINUER
+string_on,SIM,ON
+string_off,NÃO,OFF
+string_play_again,JOGAR<br>DE NOVO,REJOUER
+string_back_to_main_menu,VOLTAR<br>AO MENU,RETOUR AU MENU
+string_party_code,CÓDIGO DA SALA,CODE PARTIE
+string_join_anytime,Entre quando quiser!,Rejoignez la partie !
+string_fill_in_the_blank,(COMPLETE A FRASE!),(COMPLÉTEZ LA PHRASE !)
+string_vote_for_your_favorite,VOTE NA<br>SUA FAVORITA!,VOTEZ POUR VOTRE RÉPONSE PRÉFERÉE !
+string_vote_for_your_favorite_inline,VOTE NA SUA FAVORITA!,VOTEZ POUR VOTRE RÉPONSE PRÉFERÉE !
+string_choose_mini_games,Escolha 6 minijogos,Choisissez 6 mini-jeux
+string_choose_lighting_round,Escolha 1 Rodada Relâmpago,Choisissez une manche éclair
+string_your_custom_match,Ordem da Sua Partida,Ordre de la partie
+string_selection_complete,Seleção Concluída,Sélection terminée
+string_see_you_later,Até Mais,À bientôt
+string_join_1,Acesse,Accédez à  
+string_join_2,e,et
+string_join_3,digite o código da sala:,entrez le code de la partie :
+string_creating_room,Criando Sala...,Création de la salle…
+string_spectator_join,"Para 3 a 6 jogadores. Se mais de 6 pessoas quiserem participar, ative o ""Modo Espectador"" nas configurações!","De 3 à 6 joueurs ! S'il y a plus de 6 joueurs, activez le mode Public dans le menu Réglages."
+string_round_1,Rodada 1,Manche 1
+string_of_seven,(de 7),(sur 7)
+string_connection_lost,Conexão Perdida,Connexion perdue
+string_warning_disconnected,Você foi desconectado do servidor. Tentando reconectar,Vous êtes déconnecté du serveur. Tentative de reconnexion
+string_disconnected,Desconectado,Déconnecté
+string_book_it_prompt,INVENTE UM TÍTULO PARA ESTE LIVRO!,INVENTEZ LE TITRE DE CE LIVRE
+string_letterheads_prompt,O QUE SIGNIFICAM ESSAS 3 INICIAIS?,QUE SIGNIFIENT CES 3 LETTRES ?
+string_ootq_instructions_1,DESTA VEZ SÃO 3 PERGUNTAS<br>SÓ 60 SEGUNDOS CADA!<br>(ENTÃO SEJA RÁPIDO),ON PASSE À 3 DEVINETTES ! 60 SECONDES CHACUNE (SOYEZ RAPIDE)
+string_ootq_instructions_1_streamer,DESTA VEZ SÃO 3 PERGUNTAS<br>SÓ 90 SEGUNDOS CADA!<br>(ENTÃO SEJA RÁPIDO),ON PASSE À 3 DEVINETTES ! 90 SECONDES CHACUNE (SOYEZ RAPIDE)
+string_ootq_instructions_2,OS PONTOS AUMENTAM A CADA PERGUNTA E AS PENALIDADES VALEM EM DOBRO!,LA VALEUR DES POINTS AUGMENTE PROGRESSIVEMENT ET LES PÉNALITÉS COMPTENT DOUBLE !
+string_ootq_instructions_3,"NÃO EXISTE RESPOSTA ""CERTA""<br> AS PERGUNTAS SÃO FALSAS!<br>(É SÓ SER ENGRAÇADO)","IL N'Y A PAS DE BONNE RÉPONSE, CE SONT DES FAUSSES DEVINETTES. SOYEZ DRÔLE !"
+string_survey_says_instructions_all_points,TODOS OS PONTOS,TOUS LES POINTS
+string_survey_says_instructions_doubled,EM DOBRO!,COMPTENT DOUBLE
+string_survey_says_instructions_3_prompts,3 PERGUNTAS!<br>60 SEGUNDOS CADA!<br>SEJA ENGRAÇADO!,"3 DEVINETTES, 60 SECONDES CHACUNE. SOYEZ DRÔLE !"
+string_survey_says_instructions_3_prompts_streamer,3 PERGUNTAS!<br>90 SEGUNDOS CADA!<br>SEJA ENGRAÇADO!,"3 DEVINETTES, 90 SECONDES CHACUNE. SOYEZ DRÔLE !"
+string_trophy_joker,<size=70%>O<br><size=100%>Coringa de Ouro,<size=70%>Prix du<br><size=100%>petit comique
+string_trophy_punbelievable,<size=70%>A<br><size=100%>Placa do Trocadilho,<size=70%>Palme<br><size=100%>du Mot’jo
+string_trophy_meanie,<size=70%>A<br><size=100%>Medalha da Maldade,<size=70%>Médaille<br><size=100%> du vilain
+string_trophy_dirtybird,<size=70%>O<br><size=100%>Troféu Boca Suja,<size=70%>Trophée<br><size=100%> du gros crado
+string_trophy_freespeech,<size=70%>A<br><size=100%>Fita da Livre Expressão,<size=70%>Coupe de la<br><size=100%> liberté d'expression
+string_unknown_string,Erro: Texto Desconhecido,Error: Unknown String
+string_switch,Trocar,Changer
+string_yes,Sim,Oui
+string_no,Não,Non
+string_no_storage_available,Sem Armazenamento Disponível,Aucun stockage disponible
+string_no_storage_available_desc,Não será possível salvar configurações nem progresso. Deseja continuar sem salvar?,Vous ne pourrez pas sauvegarder les paramètres ou la progression. Voulez-vous continuer sans sauvegarde ?
+string_return_to_main_menu_desc,A sala foi fechada por inatividade,La salle était fermée pour cause d'inactivité
+string_return_to_main_menu,Sala Fechada,Salle fermée.
+string_predict_the_winner,Quem você acha que vai vencer a partida?,"Selon vous, qui va gagner ce match ?"
+string_the_spectators_giveth,Qual jogador merece 1000 pontos extras?,Quel joueur mérite 1000 points de plus ?
+string_the_spectators_taketh,Escolha um jogador para perder 1000 pontos!,Choisissez un joueur à qui voler 1000 points !
+string_title_smiling_buddha,Smiling Buddha Games,Smiling Buddha Games
+string_title_and,e,et
+string_title_vellocet,vellocet games,vellocet games
+string_title_present,apresentam,présentent
+string_insert_subtitle,[Insira a legenda aqui.],[Insérer sous-titre ici.]
+string_ok,OK,OK
+string_blank, , 
+string_network_error,Erro de Comunicação com a Rede,Une erreur de communication est survenue.
+string_network_desc,Ocorreu um erro ao conectar ao servidor. Tentar reconectar?,Erreur de connexion au serveur. Réessayer ?

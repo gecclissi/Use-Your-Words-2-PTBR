@@ -1,0 +1,181 @@
+#1 [1]Como posso fazer de você um cliente feliz?
+#2 [1]Se você não fosse meu genro, eu te demitiria.
+#4 [1]A primeira coisa que notei em você foram as mãos grandes.
+#5 [1]O que as pessoas pedem neste restaurante horrível?
+#6 [1]E o que você mais ama no nosso relacionamento?
+#8 [1]Eu tive medo... de te contar sobre o meu namorado. [2]Por quê?
+#9 [1]Esta é a minha cidade. Sei onde achar o que você realmente procura.
+#12 [1][sem legenda]
+#13 [1]Troquei os pulmões do meu filho por guelras de tubarão.
+#14 [1]Por que você não me deixa seguir meus sonhos?
+#15 [1]Eu posso tirar você daqui. Mas antes…
+#16 [1]Eu, pessoalmente, vivo segundo duas palavrinhas:
+#17 [1]Sei mais sobre você do que imagina. [2]O que você sabe?
+#18 [1]♫ Quando a sua vida for pelo ralo… [2]♫ Cante bem alto este refrão:
+#19 [1]Nunca vou esquecer o brinde que fizeram para mim.
+#20 [1]Pode ser sincero comigo, eu sou você. Então me diga…
+#21 [1]Trabalho! Esse seu trabalho idiota! Você só liga pra isso!
+#22 [1]Mas você está esquecendo uma coisa. [2]O quê?
+#23 [1]Você vem com a gente.
+#24 [2]O que está escrito?
+#25 [1]Por que você invadiu a biblioteca?
+#26 [1]Por que você não tem orgulho da sua garota?
+#27 [1][Homem branco na ONU diz algo em japonês]
+#28 [1]Sei de uma coisa que nunca vai mudar:
+#29 [1]Me diga uma coisa que eu falei no jantar.
+#30 [1]Esse é o lenço do vovô.
+#31 [1]O senhor ainda não contou como se machucou, padre.
+#32 [1][carro cai do penhasco]
+#34 [1]♫ Muito bem, crianças, cantem comigo:
+#35 [1]Mas mestre, por que está bravo conosco?
+#36 [1]Minha vida está em suas mãos. Farei tudo o que mandar!
+#37 [1]♫ A gente gosta do seu trabalho duro! [2]♫ A gente gosta de trabalhar duro!
+#38 [1]O que vamos aprender hoje?
+#39 [1]Preciso tratar de um problema entre os funcionários:
+#40 [1]Você não vai acreditar no diário da minha esposa!
+#41 [1]E aí? O cervo morreu?
+#42 [1]Como é que você arrumou um machucado desses?
+#43 [1]Certo, robô. Mostre como se cumprimenta a nova geração.
+#44 [1]O que esse negócio de metal tem de tão especial?
+#46 [1]Esquilinho, bom dia! Como foi a sua noite?
+#47 [1]Só uma coisa deixaria este jantar melhor:
+#48 [1]Quer saber o que eu vou fazer quando a guerra acabar?
+#49 [1]Mas falando sério... por que a gente não é casado?
+#50 [1]Você não quer um cara como eu?
+#51 [1]Aconselhe-me sobre como tentar os jovens.
+#52 [1]♫ Só há um jeito de um príncipe me conquistar, só um jeito de um príncipe me conquistar:
+#53 [1]Demônios! Eis o que vocês farão na Terra:
+#54 [1]Estou com tanta raiva que quebraria minha espada!
+#55 [1]Por que você está tão ranzinza hoje?
+#56 [1]Não posso acreditar! [2]Não vou acreditar!
+#57 [1]Por que você cobre a boca?
+#58 [1]Esta linha é incomum. Ela indica que…
+#59 [1][sem legenda]
+#61 [1]Você não entende. [2]Os nossos canos aprenderam… a falar!
+#62 [1]Qual foi a sua profunda revelação, senhor?
+#63 [1][sem legenda]
+#64 [1]Vou preparar os cavalos. E buscar as espadas. O que você vai fazer?
+#65 [1]Eu odeio o calor. [2]Eu odeio a umidade.
+#66 [1]Como escreveu nosso poeta favorito…
+#68 [1]E então, o que você procura num relacionamento?
+#69 [1]E agora, algo divertido…
+#70 [1]Vamos recitar as palavras mais importantes!
+#71 [1]Qual é a "notícia inacreditável"?
+#72 [1]Atenção, passageiros:
+#73 [1]Talvez eu não devesse dizer isto no velório dele, mas…
+#74 [1]Mãe, pai: talvez vocês já saibam o que vou confessar.
+#75 [1]De verdade, sempre seremos amigos. [2]Para todo o sempre.
+#76 [1]O Papai Noelzinho aqui tem algo a dizer?
+#77 [1]Vamos confessar ao mesmo tempo:
+#78 [1]Por que você vive tão rabugento em casa?
+#79 [1]Sente e converse com o vovô.
+#80 [1]Francamente! Por que a vovó se casou com você?
+#81 [1]Querido, o que você faria sem mim?
+#82 [1]Quando eu tinha 27 anos, disse umas coisas bem idiotas.
+#83 [1]♫ Se o meu dia foi ruim, eu vou pra casa e digo assim:
+#84 [1]Precisamos de um líder! [2]Precisamos de um plano!
+#85 [1]Usarei meu machado contra o czar! [2]E eu usarei minha espada!
+#86 [1]Ninguém vai me ajudar?
+#87 [1]Por que o Papai Noel não veio ao nosso castelo?
+#88 [1]É enorme! De onde você acha que veio?
+#90 [1]E então… como estou?
+#93 [1][sem legenda]
+#94 [1]Por que tanto barulho no seu quarto, vovô?
+#95 [1]Mas… como você sabe que eu sou o pai?
+#97 [1]Por que seu último terapeuta largou você?
+#98 [1][sem legenda]
+#100 [1]Antes de partir, só quero que você saiba:
+#102 [1]Sim, sim, mas por que você não gosta da nossa nora?
+#103 [1]Quer uma carona?
+#104 [1]Uma coisa eu digo sobre a sua vida, vovô…
+#105 [1]E agora, um anúncio sobre Sin Mun Hyok: [2]Nossa... é o seu pai!
+#106 [1]Se você é mesmo o Papai Noel, cadê suas renas?
+#107 [1]♫ Não se assuste com a minha aparência…
+#108 [1]♫ Uma coisa que eu queria que as crianças soubessem do Papai Noel:
+#109 [1]♫ Acho que a bruxa está cozinhando crianças lá dentro!
+#110 [1]Certo, agora me diga: o que tem embaixo do casaco do Papai Noel?
+#111 [1]Quem poderia estragar a diversão do Papai Noel?
+#113 [1]Toda essa confusão começou porque a mamãe é esquecida.
+#114 [1]Por que o vovô chora?
+#115 [1]Desculpe rir, mas…
+#117 [1]Algum arrependimento sobre o velório?
+#118 [1]♫ Como acabar minha canção? Eis a minha decisão:
+#119 [1]Não sei por quê, mas estou com vontade de…
+#120 [1]Vocês, crianças, têm vida mansa! No meu tempo…
+#122 [1]Eu serei o que você quiser que eu seja.
+#123 [1]Eu vi! Um monstro! Arrancando estrelas do céu!
+#124 [1]Bem, crianças, foi divertido. Mas agora preciso ir correndo.
+#125 [1]♫ Você é esperto, é charmoso, mas o mais importante…
+#126 [1]O que você faz de verdade? Escreve? Esculpe ou pinta?
+#127 [1]E que prêmio eu ganhei?
+#128 [1]Sei que você me ama. Mas o que eu não sei é…
+#129 [1]Citando meu pai em seu leito de morte:
+#130 [1]A gente toma uns drinques e aí, mais tarde…
+#131 [1]Você é desastrado demais. [2]E também é preguiçoso demais!
+#132 [1]Traga minhas botas grandes. [2]Para que você quer isso a esta hora?
+#134 [1]Talvez eu deva falar como os jovens falam:
+#135 [1]De fato! Quer saber o que me irrita?
+#138 [1]Como faço para ela me obedecer? [2]Cante suas ordens, assim:
+#139 [1]Desculpe a respiração! Acabei de me exercitar bastante. [2]Fazendo o quê, vovô?
+#140 [1]Preciso escrever algo para ele me deixar em paz… mas o quê?
+#141 [1]Antes de morrer… o titio disse suas últimas palavras?
+#142 [1]Desculpe. Pode seguir seu caminho.
+#144 [1]Isto vai explodir sua cabeça:
+#145 [1]Venha, vou mostrar uma coisa incrível. [2]O que é?
+#148 [1]Estou preocupada; está tudo certo aí?
+#149 [1]Você precisa confessar um "pecado incomum"?
+#152 [1]O que fez você se apaixonar por mim?
+#153 [1]Um novo decreto do czar russo:
+#154 [1]Achei a noite passada uma experiência muito sensual.
+#155 [1]♫ Sua mãe é tão velha…
+#156 [1]Ninguém tem vindo ao meu restaurante!
+#157 [1]Por que todos os aldeões riram de mim?
+#160 [1]Mas por que se vingar… do Papai Noel?
+#161 [1]Vou te contar um segredo sobre a sua mãe:
+#162 [1]Se você quer deixar a esposa feliz de verdade…
+#163 [1]Como você se virou naquela ilha só com os seus cachorros?
+#164 [1][sem legenda]
+#165 [1]Admito que certas coisas me afligem. [2]O que aflige você?
+#166 [1]Macacos me mordam! Meu funcionário idiota está na TV!
+#167 [1]Não tema, vamos resolver este mistério.
+#169 [1]Doutor, por que a anatomia da minha espécie o incomoda?
+#170 [1]É uma emergência, capitão. O que fará primeiro?
+#172 [1]♫ Faz tanto tempo que estou nesta árvore…
+#173 [1]♫ Sou um homem simples… mas tenho um problema…
+#174 [1]Irmão! [2]Irmão!
+#175 [1]Vou mostrar como se faz: primeiro, a pose! Depois, abra…
+#176 [1]Nada me faria trabalhar para você.
+#177 [1]A esta altura, nada que você diga me surpreenderia.
+#178 [1]Qual é o seu problema, hein?
+#179 [1]Eu sou um cara legal, pergunte aos meus bichinhos!
+#185 [1]♫ Todos os homens que amei me dizem a mesma coisa:
+#187 [1]Você aprendeu muito como garoto de programa?
+#188 [1]Fique quieto. [2]Por que ainda estamos no armário?
+#189 [1]Ensaie o que você vai dizer à polícia. [2]          Lá vai:
+#190 [1]Consegui a cueca do assassino. [2]O que você deduz?
+#191 [1]Acredite, dei a ela uma noite inesquecível.
+#192 [1]Deixe-me realizar suas fantasias. O que devo fazer?
+#194 [1][sem legenda]
+#195 [1]Qual foi a sua parte favorita da nossa lua de mel?
+#196 [1]Você acha que eu sou uma "boa menina"?
+#197 [1]Aborde uma mulher assim:
+#198 [1]E esta noite, na sua noite de núpcias…
+#199 [1]A vovó disse que você é uma menina má.
+#200 [1]Pelo visto, você não sabe para que serve um homem.
+#201 [1]Não, o mestre proibiu você de tocar na vara de bambu dele!
+#202 [1]Adivinha o que eu quero fazer com você mais tarde? [2]Conta, conta.
+#203 [1]Confesse seus pecados.
+#205 [1][sem legenda]
+#206 [1]Por que você não me contou antes que estava grávida?
+#207 [1]♫ Primeiro, tomamos uns drinques. E aí…
+#208 [1]Você toca algum outro instrumento?
+#209 [1]Pessoal! O que está acontecendo aqui?
+#210 [1]Enfim sós. O que vamos fazer?
+#211 [1]Thob! O que você conseguiu descobrir sobre este planeta?
+#212 [1]♫ …o que ela faria com um gostosão desses?
+#213 [1]Deve haver algum motivo para as mulheres amarem você!
+#214 [1]Quer que a gente diga umas últimas palavras à sua esposa?
+#216 [1]Você não gosta de dividir a parede com o meu quarto?
+#217 [1]Está rolando um boato sobre a sua esposa…
+#218 [1]À noite, enquanto as crianças dormem…
+#219 [1]Nunca esqueceremos você, nem suas lindas filhas.

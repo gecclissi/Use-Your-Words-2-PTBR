@@ -1,0 +1,49 @@
+#1 [2]Quem é o jogador mais fofo? [4]PARA OS ESPECTADORES, O JOGADOR MAIS FOFO É...
+#2 [2]Quem é o jogador mais inteligente? [4]PARA OS ESPECTADORES, O JOGADOR MAIS INTELIGENTE É...
+#3 [2]Quem tem mais chance de escrever uma resposta grosseira? [4]ESPECTADORES: QUEM TEM MAIS CHANCE DE ESCREVER UMA GROSSERIA...
+#4 [2]Quem tem o coração mais puro? [4]PARA OS ESPECTADORES, QUEM TEM O CORAÇÃO MAIS PURO É...
+#5 [2]Quem é o mais linguarudo? [4]PARA OS ESPECTADORES, O MAIS LINGUARUDO É...
+#6 [2]Quem tem o melhor cabelo? [4]PARA OS ESPECTADORES, QUEM TEM O MELHOR CABELO É...
+#7 [2]Quem é o jogador mais espirituoso? [4]PARA OS ESPECTADORES, O JOGADOR MAIS ESPIRITUOSO É...
+#8 [2]Em qual jogador você confiaria numa crise? [4]NUMA CRISE, OS ESPECTADORES CONFIARIAM EM...
+#9 [2]Quem é o jogador mais bobo? [4]PARA OS ESPECTADORES, O JOGADOR MAIS BOBO É…
+#10 [2]Quem tem mais chance de usar cueca na cabeça? [4]QUEM TEM MAIS CHANCE DE USAR CUECA NA CABEÇA…
+#11 [2]Quem tem mais chance de perder no "Eu Nunca"? [4]QUEM TEM MAIS CHANCE DE PERDER NO "EU NUNCA":
+#12 [2]Quem tem o maior ego? [4]PARA OS ESPECTADORES, QUEM TEM O MAIOR EGO É:
+#13 [2]Quem você escolheria para o seu time de queimada? [4]OS ESPECTADORES ESCOLHERIAM VOCÊ PARA O TIME DE QUEIMADA:
+#14 [2]Qual título também foi cogitado para Use Your Words? [8]Funnyhaus [9]^^Stratejest [10]SnarkTank [11]GiggleClick
+#15 [2]Qual plataforma recebeu o primeiro "Use Your Words"? [8]Playstation 3 [9]^^Wii U [10]Gizmondo [11]Xbox 360
+#16 [2]Qual dublador inspirou a voz do nosso locutor? [8]Billy West [9]^^Gary Owen [10]Parker Simmons [11]Mel Blanc
+#17 [2]Qual minijogo "estilo Twitter" acabou virando o Survey Says? [8]MurderTheyTwote [9]^^#Hashtaggery [10]Twits! [11]Post-It Twotes
+#18 [2]Durante o desenvolvimento, qual era o nome do "Blankomatic"? [8]Fill It Right In! [9]Finish Him! [10]^^Blankedy-Blank [11]Insert Here
+#19 [2]No nosso protótipo, qual era o nome do "Extra, Extra"? [8]Clickbaitery [9]^^¡Captionista! [10]Headline News [11]Read All About It!
+#20 [2]Qual minijogo quase entrou no primeiro "Use Your Words"? [8]Sign Me Up [9]^^Book It! [10]Sub the Title [11]Letterheads
+#21 [2]Qual celebridade NÃO apareceu em um clipe do "Sub the Title"? [8]Bruce Lee [9]William Shatner [10]^^Charlton Heston [11]Yuri Nikolin
+#22 [2]Qual década inspirou o estilo visual de Use Your Words? [8]Anos 1970 [9]Anos 1950 [10]Anos 1940 [11]^^Anos 1960
+#23 [2]Qual recurso NÃO existia no primeiro "Use Your Words"? [8]Modo Família [9]Modo Espectador [10]^^Partida Personalizada [11]Controle de volume da música
+#24 [2]Durante o desenvolvimento, qual era o nome do "Botão de Isca"? [8]^^Chutar! [9]Amarelar [10]Saída de Emergência [11]Rolar os Dados
+#25 [2]Por que nosso estúdio se chama "Smiling Buddha Games"? [8]Os dois são budistas devotos [9]Foi o único nome em que pensaram [10]^^Eles se conheceram no Smiling Buddha Bar, em Toronto [11]O tio budista do Brent o desafiou
+#26 [2]Qual seria o nome original de “Jeopardy”? [8]^^What's The Question? [9]Peril! [10]Double Jeopardy [11]Star Trebek: Deep Space Nerd
+#27 [2]Quando "Family Feud" estreou? [8]1986 [9]1965 [10]^^1976 [11]1989
+#28 [2]Bob Barker, apresentador de “The Price is Right”, pedia que o público fizesse isto: [8]Não jogar lixo no chão [9]^^Castrar seus bichinhos [10]Seguir em frente! [11]Ficar ligado na Roda da Fortuna!
+#29 [2]O que NÃO era uma “ajuda” em “Quem Quer Ser um Milionário?” [8]Ligar para um amigo [9]Perguntar à plateia [10]^^Pagar para escapar [11]50/50
+#30 [2]Quem nunca apresentou Family Feud? [8]^^Howie Mandell [9]Richard Karn [10]Steve Harvey [11]Louie Anderson
+#31 [2]Quem foi a primeira pessoa a apresentar "Hollywood Game Night"? [8]Lana Del Rey [9]Catherine O'Hara [10]Ellen Degeneres [11]^^Jane Lynch
+#32 [2]Qual é o famoso bordão de "The Weakest Link"? [8]A corrente é tão forte quanto você. [9]^^Você é o Elo Mais Fraco… adeus. [10]Adeus e Boa Sorte [11]O Elo Mais Fraco… é Você!
+#33 [2]Qual programa dos anos 1980 criou a expressão “No Whammies”? [8]Try Your Hand [9]Take Your Time [10]^^Press Your Luck [11]Who's Got the Button?
+#34 [2]Quando estreou a primeira versão de "Supermarket Sweep"? [8]^^1965 [9]2003 [10]1997 [11]1988
+#35 [2]Qual programa diz que “tudo é inventado e os pontos não importam”? [8]A Casa Maluca do Nietzsche [9]^^Whose Line is it Anyway? [10]What’s my Line? [11]Roda do Niilismo
+#36 [2]O que gritam no começo dos episódios de "Wheel of Fortune"? [8]Gira! Essa! Roda! [9]Vamos! Ganhar! Uma! Grana! [10]Sajak, Sajak, Sajak! [11]^^Wheel! Of! Fortune!
+#37 [2]Howie Mandell, apresentador de Deal or No Deal, se declara... [8]^^Germofóbico [9]Aracnofóbico [10]Claustrofóbico [11]"Carecão Gostoso"
+#38 [2]ABACAXI NA PIZZA? [4][NUMBER]% dizem %ANSWER% para abacaxi na pizza! [8]Sim! [9]Não!
+#39 [2]ONDE VOCÊ PREFERIRIA MORAR? [4][NUMBER]% prefeririam<br>morar em: %ANSWER% [8]Um barco [9]Um motorhome [10]Uma minicasa [11]Um mundo de dor
+#40 [2]QUAL É O MELHOR BICHO DE ESTIMAÇÃO: CÃO OU GATO? [4][NUMBER]% dizem que os melhores bichos são: %ANSWER% [8]Cães [9]Gatos
+#41 [2]ESCOLHA UM ÚNICO CAFÉ DA MANHÃ PARA O RESTO DA VIDA! [4][NUMBER]% comeriam só isto no café da manhã, para sempre: %ANSWER% [8]Waffles [9]Panquecas [10]Cereal [11]Rabanada
+#42 [2]QUAL É O INSTRUMENTO MUSICAL MAIS ROMÂNTICO? [4][NUMBER]% disseram que o <br>instrumento mais romântico é… %ANSWER%?! [8]Acordeão [9]Viela de roda [10]Gaita de foles [11]Buzina
+#43 [2]PERSONAGEM DE DESENHO MAIS ATRAENTE [4][NUMBER]% parecem sentir <br>atração por… %ANSWER%?! [8]Patolino [9]Beavis [10]Mamãe Pig [11]Sandy Bochechas
+#44 [2]QUAL PERSONAGEM DE DESENHO DEVERIA SER PRESIDENTE? [4]Se tivéssemos um<br>presidente de desenho, <br>[NUMBER]% escolheriam... %ANSWER%?! [8]Seu Sirigueijo [9]Moe, dos Simpsons [10]Hortelino [11]Sr. Crocker
+#45 [2]EM QUAL UNIVERSO FICTÍCIO VOCÊ PREFERIRIA VIVER? [4][NUMBER]% escolheriam <br>viver no universo de %ANSWER% [8]O Senhor dos Anéis [9]Marvel Comics [10]Pokémon [11]Star Trek
+#46 [2]MELHOR LANCHINHO DA MADRUGADA? [4][NUMBER]% preferem este lanchinho da madrugada: %ANSWER%! [8]Queijo ralado [9]Comida tailandesa gelada [10]Doritos [11]Ben & Jerry's
+#47 [2]QUAL É O ALIENÍGENA MAIS ATRAENTE? [4][NUMBER]% disseram que o <br>alienígena mais atraente é... %ANSWER%?! [8]Chewbacca [9]Um Xenomorfo [10]Worf, o Klingon [11]Thanos
+#48 [2]QUAL DESTAS É A COMIDA MAIS ESTRANHA? [4][NUMBER]% disseram que a comida<br>mais estranha é: %ANSWER% [8]Feijão na torrada [9]Caçarola de batata-doce [10]Blutwurst [11]Tacos de língua de boi
+#49 [2]QUAL DESTAS PALAVRAS É MAIS DIVERTIDA DE GRITAR? [4][NUMBER]% disseram que o mais <br>divertido de gritar é... %ANSWER%  [8]Babaganuche! [9]Cala essa matraca! [10]Ai, que piripaque! [11]Fahrvergnügen!

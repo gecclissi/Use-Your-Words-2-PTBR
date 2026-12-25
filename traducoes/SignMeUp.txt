@@ -1,0 +1,40 @@
+#2 [1]O que estaria escrito na placa?
+#4 [1]O que estaria escrito na placa?
+#9 [1]O que você acha que esta placa diria?
+#10 [1]O que esta placa diria?
+#11 [1]Escreva algo para a placa desta cafeteria!
+#12 [1]O que esta placa diria?
+#13 [1]O que esta placa diria?
+#14 [1]O que estaria escrito na placa?
+#15 [1]O que esta placa deveria dizer?
+#16 [1]Que tipo de "informação" tem nesta janela?
+#20 [1]O que o Papai Noel está dizendo?
+#25 [1]O que poderia estar escrito naquela placa?
+#26 [1]O que diz a placa do "Motel Nem-Te-Conto"?
+#27 [1]O que diz a placa do velho posto Munch -N- Pump?
+#31 [1]O que esta placa diria?
+#33 [1]O que poderia estar escrito nesta placa?
+#34 [1]Escreva algo que caberia nesta placa!
+#41 [1]O que esta placa diria?
+#43 [1]O que deveria estar escrito nesta placa?
+#44 [1]Escreva um rótulo para esta caixa!
+#45 [1]O que o Tio Sam está dizendo?
+#48 [1]Você decide o que está escrito nesse pedaço de papel!
+#49 [1]Escreva algo para essa placa!
+#54 [1]Escreva algo para esse pedaço de papel!
+#55 [1]Que palavras ele pintaria nas costas dela?
+#57 [1]Escreva algo para a lateral dessa coisa!
+#60 [1]O que a placa dele diria?
+#61 [1]Escreva um rótulo para este saco!
+#63 [1]O que a placa diria?
+#65 [1]O que está escrito nessa caixa?
+#69 [1]O que estaria escrito na lousa?
+#71 [1]O que estaria escrito na placa?
+#72 [1]O que diz o letreiro aqui?
+#75 [1]O que estaria escrito nesse ovo?
+#80 [1]Que dia é "HO-JE"?
+#81 [1]Qual é a mensagem do futuro?
+#82 [1]O que está escrito na capa do livro?
+#83 [1]O que diz a placa da menininha?
+#84 [1]Escreva algo para a placa de papelão deles
+#86 [1]Bem... o que diz o Sherlock?
