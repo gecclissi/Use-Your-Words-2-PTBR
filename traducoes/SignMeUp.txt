@@ -36,5 +36,5 @@
 #81 [1]Qual é a mensagem do futuro?
 #82 [1]O que está escrito na capa do livro?
 #83 [1]O que diz a placa da menininha?
-#84 [1]Escreva algo para a placa de papelão deles
+#84 [1]Escreva algo para a placa de papelão delas
 #86 [1]Bem... o que diz o Sherlock?
